@@ -1,5 +1,5 @@
-INSERT INTO USERS (id, name, email, password, phone, gender,role)
-VALUES (10,'Marina','marishka@admin.com','$2a$12$gLa0rTM984TjxpsBRE6lqusVfq/LqIZWXYILGQKQuT9Vzn3KJMcty','758249-09','F','ADMIN'),
+`INSERT INTO USERS (id, name, email, password, phone, gender,role)
+VALUES (10,'Marina','marishka@admin.com','$2a$12$gLa0rTM984TjxpsBRE6lqusVfq/LqIZWXYILGQKQuT9Vzn3KJMcty','758249-09','F','ADMIN');
         (20,'Lilia Krasula','lilly@gmail.com','$2a$12$AORp6zABD8oyEARd22qQh.SIGOvnhgpBDyfIs4sLE8SiSimnYdDQi', '346378-989-00','F','USER'),
         (30,'Eleonora Belan','elya@gmail.com','$2a$12$D49r.Z6Qwa3QLggH19x8..fL9LvSM4FT9d6Im97vGSue/Jzl7PMne', '456-980-23','F','USER'),
         (40,'Tanya Vakulenko', 'tanyush@gmail.com', '$2a$12$1CaFw0EBKzyYp3otaYhRIui.PzimZrcrvOthOLiwTzrEu7RE1A3mW', '345-890-90','F','USER'),

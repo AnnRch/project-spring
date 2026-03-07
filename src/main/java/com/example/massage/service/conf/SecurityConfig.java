@@ -1,7 +1,6 @@
 package com.example.massage.service.conf;
 
 import com.example.massage.service.security.JwtAuthFilter;
-import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.context.annotation.Bean;
 import org.springframework.context.annotation.Configuration;
@@ -23,9 +22,6 @@ import org.springframework.web.cors.CorsConfigurationSource;
 @Configuration
 @EnableWebSecurity
 public class SecurityConfig {
-
-//    @Autowired
-//    private JwtAuthFilter jwtAuthFilter;
 
     @Autowired
     private BCryptPasswordEncoder passwordEncoder;

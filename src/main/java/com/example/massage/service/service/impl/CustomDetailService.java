@@ -2,7 +2,6 @@ package com.example.massage.service.service.impl;
 
 import com.example.massage.service.model.User;
 import com.example.massage.service.repo.UserRepository;
-import lombok.RequiredArgsConstructor;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.security.core.GrantedAuthority;
 import org.springframework.security.core.authority.SimpleGrantedAuthority;
@@ -17,7 +16,6 @@ import java.util.List;
 @Service
 public class CustomDetailService implements UserDetailsService {
 
-
     @Autowired
     private UserRepository userRepository;
 
@@ -26,13 +24,11 @@ public class CustomDetailService implements UserDetailsService {
         User user = userRepository.findByName(username)
                 .orElseThrow(() -> new UsernameNotFoundException("User not found"));
 
-
         List<GrantedAuthority> authorities = new ArrayList<>();
 
-        if(user.getRole() != null){
+        if (user.getRole() != null) {
             authorities.add(new SimpleGrantedAuthority("ROLE_" + user.getRole()));
         }
-
         return new org.springframework.security.core.userdetails.User(
                 user.getName(),
                 user.getPassword(),

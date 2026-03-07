@@ -5,18 +5,14 @@ import com.example.massage.service.mappers.MassageMapper;
 import com.example.massage.service.mappers.MasterMapper;
 import com.example.massage.service.mappers.SalonMapper;
 import com.example.massage.service.model.Massage;
-import com.example.massage.service.model.Master;
 import com.example.massage.service.model.Salon;
-import com.example.massage.service.model.User;
 import com.example.massage.service.model.enums.BodyPart;
 import com.example.massage.service.repo.MassageRepository;
-import com.example.massage.service.repo.SalonRepository;
 import com.example.massage.service.responseDTO.ResponseMassageDTO;
 import com.example.massage.service.responseDTO.ResponseMasterDTO;
 import com.example.massage.service.responseDTO.ResponseSalonDTO;
 import com.example.massage.service.service.MassageService;
 import com.example.massage.service.updaterequestDTO.RequestMassageDTO;
-import com.example.massage.service.updaterequestDTO.RequestSalonDTO;
 import lombok.RequiredArgsConstructor;
 import org.springframework.stereotype.Service;
 

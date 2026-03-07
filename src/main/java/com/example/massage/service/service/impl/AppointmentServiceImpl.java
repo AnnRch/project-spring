@@ -147,7 +147,7 @@ public class AppointmentServiceImpl implements AppointmentService {
        if(id == null || date == null)
            return null;
 
-        Salon salon = salonRepository .findById(id).orElse(null);
+        Salon salon = salonRepository.findById(id).orElse(null);
         if(salon == null)
             return null;
 
@@ -166,7 +166,7 @@ public class AppointmentServiceImpl implements AppointmentService {
         if(id == null || email == null || date == null)
             return null;
 
-        Salon salon = salonRepository .findById(id).orElse(null);
+        Salon salon = salonRepository.findById(id).orElse(null);
         Master master = masterRepository.findByEmail(email);
 
         if(salon == null || master == null)
